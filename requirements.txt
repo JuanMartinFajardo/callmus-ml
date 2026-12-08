@@ -1,0 +1,7 @@
+numpy>=1.26
+torch>=2.2
+pytest>=8
+# opcional, solo para registrar las pérdidas del entrenamiento (train_cfr.py)
+# tensorboard
+# opcional, solo para la gráfica de arena.py --plot
+# matplotlib

@@ -1,0 +1,37 @@
+💾 [GIMNASIO] Tabla de Expected Values cargada en caché global.
+💾 [GIMNASIO] Tabla de Expected Values cargada en caché global.
+🥊 Cargando gladiadores en la Arena...
+🧠 Cargando red Deep CFR deep_cfr_mus_bot_cfr5_iter_3300.pth …
+📂 Cargando tabla tabular checkpoint.pkl …
+   2,815,571 info-sets · tabular solver_20260905_000433_fc1f iter=1088008
+✅ Modelos listos.
+⚔️ ¡Comienza el combate! 1000 partidas.
+   M1 = deep_cfr_mus_bot_cfr5_iter_3300.pth
+   M2 = tabular solver_20260905_000433_fc1f iter=1088008
+   (asientos permutados: partidas pares intercambian MODELO_1/2)
+Partida 50/1000 | Marcador: M1 [33 - 17] M2 | Lidera M1 | WR M1 66.0% [52.2%, 77.6%]
+Partida 100/1000 | Marcador: M1 [62 - 38] M2 | Lidera M1 | WR M1 62.0% [52.2%, 70.9%]
+Partida 150/1000 | Marcador: M1 [88 - 62] M2 | Lidera M1 | WR M1 58.7% [50.7%, 66.2%]
+Partida 200/1000 | Marcador: M1 [120 - 80] M2 | Lidera M1 | WR M1 60.0% [53.1%, 66.5%]
+Partida 250/1000 | Marcador: M1 [150 - 100] M2 | Lidera M1 | WR M1 60.0% [53.8%, 65.9%]
+Partida 300/1000 | Marcador: M1 [186 - 114] M2 | Lidera M1 | WR M1 62.0% [56.4%, 67.3%]
+Partida 350/1000 | Marcador: M1 [213 - 137] M2 | Lidera M1 | WR M1 60.9% [55.7%, 65.8%]
+Partida 400/1000 | Marcador: M1 [240 - 160] M2 | Lidera M1 | WR M1 60.0% [55.1%, 64.7%]
+Partida 450/1000 | Marcador: M1 [269 - 181] M2 | Lidera M1 | WR M1 59.8% [55.2%, 64.2%]
+Partida 500/1000 | Marcador: M1 [304 - 196] M2 | Lidera M1 | WR M1 60.8% [56.5%, 65.0%]
+Partida 550/1000 | Marcador: M1 [329 - 221] M2 | Lidera M1 | WR M1 59.8% [55.7%, 63.8%]
+Partida 600/1000 | Marcador: M1 [358 - 242] M2 | Lidera M1 | WR M1 59.7% [55.7%, 63.5%]
+Partida 650/1000 | Marcador: M1 [386 - 264] M2 | Lidera M1 | WR M1 59.4% [55.6%, 63.1%]
+Partida 700/1000 | Marcador: M1 [418 - 282] M2 | Lidera M1 | WR M1 59.7% [56.0%, 63.3%]
+Partida 750/1000 | Marcador: M1 [447 - 303] M2 | Lidera M1 | WR M1 59.6% [56.0%, 63.1%]
+Partida 800/1000 | Marcador: M1 [483 - 317] M2 | Lidera M1 | WR M1 60.4% [56.9%, 63.7%]
+Partida 850/1000 | Marcador: M1 [516 - 334] M2 | Lidera M1 | WR M1 60.7% [57.4%, 63.9%]
+Partida 900/1000 | Marcador: M1 [546 - 354] M2 | Lidera M1 | WR M1 60.7% [57.4%, 63.8%]
+Partida 950/1000 | Marcador: M1 [573 - 377] M2 | Lidera M1 | WR M1 60.3% [57.2%, 63.4%]
+Partida 1000/1000 | Marcador: M1 [598 - 402] M2 | Lidera M1 | WR M1 59.8% [56.7%, 62.8%]
+
+🏁 FINAL DEL COMBATE
+🏆 M1 (deep_cfr_mus_bot_cfr5_iter_3300.pth): 598 victorias (59.8%)  IC95% [56.7, 62.8]
+🏆 M2 (tabular solver_20260905_000433_fc1f iter=1088008): 402 victorias (40.2%)
+➡️  Gana M1 con claridad (el IC95% queda entero por encima de 50%).
+📈 Gráfica: arena_cfr5_vs_b4own.png
